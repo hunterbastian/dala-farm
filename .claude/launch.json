@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "farm-game (dev)",
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["run"],
+      "port": 0
+    },
+    {
+      "name": "farm-game (release)",
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["run", "--release"],
+      "port": 0
+    }
+  ]
+}
